@@ -1,0 +1,6 @@
+{
+  "name": "ShelfLab",
+  "description": "AI-based food quality and remaining shelf-life predictor powered by storage temperature, humidity, duration, and food-specific spoilage kinetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
