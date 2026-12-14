@@ -1,6 +1,7 @@
 🍎 AI-Based Food Quality Predictor
 
 📌 About the Project
+https://ai.studio/apps/a80b59d1-e297-4d7c-850a-11bf01a7ffc3?fullscreenApplet=true
 
 The AI-Based Food Quality Predictor is a smart solution designed to estimate food quality and remaining shelf life based on storage conditions.
 
